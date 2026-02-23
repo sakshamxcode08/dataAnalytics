@@ -1,0 +1,280 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "mount_file_id": "16xRdfIedy1GvG5_ZpdMANckFQQZ3KmBf",
+      "authorship_tag": "ABX9TyMOcz+mMU4/2z3ACk5SlIbR",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/sakshamxcode08/dataAnalytics/blob/main/pythanDA\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Ml6O9PbU0Z0f",
+        "outputId": "96b22a24-4068-46f6-8cbf-4ff083f2b4cd"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "        0\n",
+            "0   Greek\n",
+            "1     For\n",
+            "2   Greek\n",
+            "3      is\n",
+            "4  portal\n",
+            "5     for\n",
+            "6   Greek\n"
+          ]
+        }
+      ],
+      "source": [
+        "import pandas as pd\n",
+        "lst = ['Greek','For', 'Greek', 'is', 'portal', 'for', 'Greek']\n",
+        "df=pd. DataFrame(lst)\n",
+        "print (df)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import statistics\n",
+        "import math\n",
+        "\n",
+        "data = [10, 20, 20, 30, 40]\n",
+        "\n",
+        "mean = statistics.mean(data)\n",
+        "median = statistics.median(data)\n",
+        "mode = statistics.mode(data)\n",
+        "variance = statistics.variance(data)\n",
+        "std_dev = math.sqrt(variance)\n",
+        "\n",
+        "print(\"Mean =\", mean)\n",
+        "print(\"Median =\", median)\n",
+        "print(\"Mode =\", mode)\n",
+        "print(\"Variance =\", variance)\n",
+        "print(\"Standard Deviation =\", std_dev)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "6RwU2q-z3MoE",
+        "outputId": "7f7241cb-364c-4b57-b9e7-bc425240a21b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Mean = 24\n",
+            "Median = 20\n",
+            "Mode = 20\n",
+            "Variance = 130\n",
+            "Standard Deviation = 11.40175425099138\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "arr = np.array([1, 2, 3, 4, 5, 6])\n",
+        "\n",
+        "# Sum and Mean\n",
+        "print(\"Sum =\", np.sum(arr))\n",
+        "print(\"Mean =\", np.mean(arr))\n",
+        "\n",
+        "# Maximum and Minimum\n",
+        "print(\"Maximum =\", np.max(arr))\n",
+        "print(\"Minimum =\", np.min(arr))\n",
+        "\n",
+        "# Reshape array\n",
+        "reshaped = arr.reshape(2, 3)\n",
+        "print(\"Reshaped Array:\\n\", reshaped)\n",
+        "\n",
+        "# Element-wise multiplication\n",
+        "print(\"Element-wise Multiplication:\\n\", arr * arr)"
+      ],
+      "metadata": {
+        "id": "Pz8os1mc3O68"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "A = np.array([[1, 2], [3, 4]])\n",
+        "B = np.array([[5, 6], [7, 8]])\n",
+        "\n",
+        "# Addition\n",
+        "print(\"Addition:\\n\", A + B)\n",
+        "\n",
+        "# Subtraction\n",
+        "print(\"Subtraction:\\n\", A - B)\n",
+        "\n",
+        "# Matrix Multiplication\n",
+        "print(\"Matrix Multiplication:\\n\", np.dot(A, B))\n",
+        "\n",
+        "# Transpose\n",
+        "print(\"Transpose of A:\\n\", A.T)"
+      ],
+      "metadata": {
+        "id": "4ugOo2AH6zTV"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "arr = np.random.rand(10)\n",
+        "\n",
+        "print(\"Array =\", arr)\n",
+        "print(\"Mean =\", np.mean(arr))\n",
+        "print(\"Standard Deviation =\", np.std(arr))\n",
+        "print(\"Minimum =\", np.min(arr))\n",
+        "print(\"Maximum =\", np.max(arr))"
+      ],
+      "metadata": {
+        "id": "8uYbFPJc66eI"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "from scipy import stats\n",
+        "\n",
+        "data = [10, 12, 14, 16, 18]\n",
+        "\n",
+        "# Mean using scipy\n",
+        "mean = stats.tmean(data)\n",
+        "print(\"Mean =\", mean)\n",
+        "\n",
+        "# T-test\n",
+        "sample1 = [10, 12, 14, 16, 18]\n",
+        "sample2 = [11, 13, 15, 17, 19]\n",
+        "\n",
+        "t_stat, p_value = stats.ttest_ind(sample1, sample2)\n",
+        "print(\"T-statistic =\", t_stat)\n",
+        "print(\"P-value =\", p_value)"
+      ],
+      "metadata": {
+        "id": "ijBeqwsy689x"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "from scipy import integrate\n",
+        "\n",
+        "def func(x):\n",
+        "    return x**2\n",
+        "\n",
+        "result, error = integrate.quad(func, 0, 1)\n",
+        "\n",
+        "print(\"Integration Result =\", result)"
+      ],
+      "metadata": {
+        "id": "HgTv47Aj7D75"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "from scipy import optimize\n",
+        "\n",
+        "def func(x):\n",
+        "    return x**2 + 4*x + 4\n",
+        "\n",
+        "result = optimize.minimize(func, x0=0)\n",
+        "\n",
+        "print(\"Minimum Value =\", result.fun)\n",
+        "print(\"At x =\", result.x)"
+      ],
+      "metadata": {
+        "id": "rag0AwaP7FAF"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#colum Selection\n",
+        "import pandas as pd\n",
+        "\n",
+        "data = {\n",
+        "    'Name': ['Jai', 'Princi', 'Gaurav', 'Anuj'],\n",
+        "    'Age': [27, 24, 22, 32],\n",
+        "    'Address': ['Delhi', 'Kanpur', 'Allahabad', 'Kannauj'],\n",
+        "    'Qualification': ['MSc', 'MA', 'MCA', 'PhD']\n",
+        "}\n",
+        "\n",
+        "df = pd.DataFrame(data)\n",
+        "\n",
+        "print(df[['Name', 'Qualification']])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "cE_NxSyi9-ap",
+        "outputId": "d3021877-10d3-4871-cb7a-93257902dcb7"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "     Name Qualification\n",
+            "0     Jai           MSc\n",
+            "1  Princi            MA\n",
+            "2  Gaurav           MCA\n",
+            "3    Anuj           PhD\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
